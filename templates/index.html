@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthcare Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header class="chat-header">
+      <img src="{{ url_for('static', filename='nurse.png') }}" alt="Bot Icon">
+      <div>
+        <h1>Healthcare Assistant</h1>
+        <p>Your smart medical helper</p>
+      </div>
+      <div class="header-buttons">
+        <select id="theme-selector">
+          <option value="light">🌞 Light</option>
+          <option value="dark">🌙 Dark</option>
+          <option value="blue">🌈 Blue</option>
+          <option value="pink">💖 Pink</option>
+        </select>
+        <button id="about-toggle">ℹ️</button>
+      </div>
+    </header>
+
+    <main class="chat-box" id="chat-output">
+      <div class="message bot">
+        <img src="{{ url_for('static', filename='nurse.png') }}" class="icon" />
+        <div class="message-content">Hello! 👩‍⚕️ How can I assist you today?</div>
+      </div>
+    </main>
+
+    <form id="chat-form" class="chat-form">
+      <textarea id="query" name="query" placeholder="Type your question..." required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- About Modal -->
+  <div id="about-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>About This Chatbot</h2>
+      <p>This chatbot answers healthcare-related questions using AI. It's powered by LLaMA and LangChain.</p>
+      <button id="close-about">Close</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

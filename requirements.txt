@@ -1,0 +1,7 @@
+numpy>=1.21.0
+langchain>=0.0.300
+flask>=2.0.0
+faiss-cpu>=1.7.0  # or faiss-gpu>=1.7.0
+ctransformers>=0.2.0
+transformers>=4.0.0
+pydantic>=1.8.0
