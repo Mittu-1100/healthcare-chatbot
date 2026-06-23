@@ -2,9 +2,9 @@
 
 ## Overview
 
-Healthcare Support Chatbot is an AI-powered medical assistance system developed using Retrieval-Augmented Generation (RAG). The chatbot retrieves relevant medical information from a knowledge base and generates context-aware responses using a Large Language Model (LLM).
+Healthcare Support Chatbot is an AI-powered medical assistance system developed using Retrieval-Augmented Generation (RAG). The chatbot retrieves relevant information from a medical knowledge base and generates context-aware responses using a Large Language Model (LLM).
 
-The project combines semantic search, vector databases, and generative AI to provide accurate healthcare-related information through an interactive web interface.
+The project combines semantic search, vector databases, and generative AI to provide healthcare-related information through an interactive web interface.
 
 ---
 
@@ -14,7 +14,7 @@ The project combines semantic search, vector databases, and generative AI to pro
 * Retrieval-Augmented Generation (RAG) architecture
 * Semantic search using FAISS vector database
 * Context-aware response generation
-* User-friendly chatbot interface
+* Interactive chatbot interface
 * Fast information retrieval from medical documents
 * Flask-based web application
 * Integration with Hugging Face Embeddings and LLaMA
@@ -69,6 +69,7 @@ healthcare-chatbot/
 ├── app.py
 ├── helper.py
 ├── requirements.txt
+├── README.md
 └── .gitignore
 ```
 
@@ -108,6 +109,32 @@ python app.py
 
 ---
 
+## Project Status
+
+🚧 This project is currently available for local execution only and has not been deployed to a public hosting platform.
+
+To run the application, clone the repository, install the required dependencies, and execute the application locally.
+
+---
+
+## Screenshots
+
+Add screenshots of the application here.
+
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+### Chat Interface
+
+![Chat Interface](screenshots/chat-interface.png)
+
+### Response Generation
+
+![Response Generation](screenshots/response.png)
+
+---
+
 ## Note
 
 This repository does not include:
@@ -133,7 +160,7 @@ These files were excluded due to their large size. To run the complete project, 
 
 ## Disclaimer
 
-This project is intended for educational and research purposes only. The chatbot should not be considered a substitute for professional medical advice, diagnosis, or treatment.
+This project is intended for educational and research purposes only. It should not be considered a substitute for professional medical advice, diagnosis, or treatment.
 
 Always consult qualified healthcare professionals for medical concerns.
 
