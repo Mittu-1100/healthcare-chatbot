@@ -2,22 +2,22 @@
 
 ## Overview
 
-The Healthcare Support Chatbot is an AI-powered medical assistance system that provides healthcare-related information using Retrieval-Augmented Generation (RAG). The chatbot retrieves relevant information from a medical knowledge base and generates accurate, context-aware responses using a Large Language Model (LLM).
+Healthcare Support Chatbot is an AI-powered medical assistance system developed using Retrieval-Augmented Generation (RAG). The chatbot retrieves relevant medical information from a knowledge base and generates context-aware responses using a Large Language Model (LLM).
 
-The project is designed to assist users in obtaining healthcare information through a conversational interface while leveraging modern AI technologies such as LangChain, FAISS, Hugging Face Embeddings, and LLaMA.
+The project combines semantic search, vector databases, and generative AI to provide accurate healthcare-related information through an interactive web interface.
 
 ---
 
 ## Features
 
-* Medical query assistance through a conversational chatbot
+* AI-powered healthcare assistance
 * Retrieval-Augmented Generation (RAG) architecture
 * Semantic search using FAISS vector database
 * Context-aware response generation
-* User-friendly web interface
-* Fast document retrieval and response generation
-* Integration with Hugging Face embedding models
-* Flask-based backend implementation
+* User-friendly chatbot interface
+* Fast information retrieval from medical documents
+* Flask-based web application
+* Integration with Hugging Face Embeddings and LLaMA
 
 ---
 
@@ -32,7 +32,7 @@ The project is designed to assist users in obtaining healthcare information thro
 
 * LangChain
 * Hugging Face Embeddings
-* LLaMA (Large Language Model)
+* LLaMA
 * CTransformers
 
 ### Vector Database
@@ -50,11 +50,21 @@ The project is designed to assist users in obtaining healthcare information thro
 ## Project Structure
 
 ```text
-Healthcare-Chatbot/
+healthcare-chatbot/
 │
 ├── src/
+│   └── prompt.py
+│
 ├── static/
+│   ├── nurse.png
+│   ├── script.js
+│   ├── send.png
+│   └── style.css
+│
 ├── templates/
+│   ├── index.html
+│   ├── doc.jpg
+│   └── nurse.png
 │
 ├── app.py
 ├── helper.py
@@ -69,9 +79,9 @@ Healthcare-Chatbot/
 1. User submits a healthcare-related query.
 2. The query is converted into vector embeddings.
 3. FAISS retrieves the most relevant medical context.
-4. Retrieved information is provided to the LLaMA model.
+4. Retrieved context is passed to the LLaMA model.
 5. The model generates a contextual response.
-6. The response is displayed through the web interface.
+6. The response is displayed through the chatbot interface.
 
 ---
 
@@ -82,26 +92,6 @@ Healthcare-Chatbot/
 ```bash
 git clone https://github.com/Mittu-1100/healthcare-chatbot.git
 cd healthcare-chatbot
-```
-
-### Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Activate Virtual Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/macOS:
-
-```bash
-source venv/bin/activate
 ```
 
 ### Install Dependencies
@@ -118,26 +108,40 @@ python app.py
 
 ---
 
+## Note
+
+This repository does not include:
+
+* Medical dataset files
+* FAISS index files
+* LLaMA model files
+
+These files were excluded due to their large size. To run the complete project, users must generate the FAISS index and provide the required model files separately.
+
+---
+
 ## Future Enhancements
 
 * Voice-based interaction
 * Multi-language support
-* Medical appointment integration
-* Real-time healthcare APIs
+* Appointment booking integration
 * Enhanced medical knowledge base
 * Cloud deployment
+* Improved response accuracy
 
 ---
 
 ## Disclaimer
 
-This project is intended for educational and research purposes only. It should not be used as a substitute for professional medical advice, diagnosis, or treatment.
+This project is intended for educational and research purposes only. The chatbot should not be considered a substitute for professional medical advice, diagnosis, or treatment.
+
+Always consult qualified healthcare professionals for medical concerns.
 
 ---
 
 ## Author
 
-**Mithilesh I.G.P**
+**Iruvaram Giriprakash Mithilesh**
 
 B.Tech Computer Science Engineering
 
