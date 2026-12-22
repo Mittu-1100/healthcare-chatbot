@@ -117,21 +117,6 @@ To run the application, clone the repository, install the required dependencies,
 
 ---
 
-## Screenshots
-
-Add screenshots of the application here.
-
-### Home Page
-
-![Home Page](screenshots/home.png)
-
-### Chat Interface
-
-![Chat Interface](screenshots/chat-interface.png)
-
-### Response Generation
-
-![Response Generation](screenshots/response.png)
 
 ---
 
@@ -144,8 +129,6 @@ This repository does not include:
 * LLaMA model files
 
 These files were excluded due to their large size. To run the complete project, users must generate the FAISS index and provide the required model files separately.
-
----
 
 ## Future Enhancements
 
